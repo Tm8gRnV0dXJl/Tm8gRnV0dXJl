@@ -2,8 +2,6 @@
 
 ### Application & AI Security Research
 
-I build practical systems for structured, authorization-first security research. My interests include application & AI security.
-
 ## Featured Project
 
 ### [Argus](https://github.com/SjM1NzNS/Argus)
